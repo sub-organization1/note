@@ -1,7 +1,7 @@
 // オフラインでもアプリを開けるようにする。自分のサイトのファイルだけを扱い、ドライブとの通信には関わらない。
 
 // 版の番号。version.js と必ず同じにする（このファイルの中身が変わることで、端末が新しい版に気づく）
-const VERSION = '1.1.0';
+const VERSION = '1.1.1';
 const CACHE = `soudan-note-${VERSION}`;
 const FILES = [
   './', 'index.html', 'oauth.html', 'config.js', 'version.js', 'manifest.webmanifest',
