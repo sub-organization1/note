@@ -1,0 +1,17 @@
+:root {
+  color-scheme: light dark;
+}
+body {
+  margin: 0;
+  padding: 25vh 28px 0;
+  font: 17px/1.75 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+  background: light-dark(#f4f5f4, #151718);
+  color: light-dark(#23282b, #e4e6e6);
+}
+main {
+  max-width: 28em;
+  margin: 0 auto;
+}
+h1 {
+  font-size: 1.25em;
+}

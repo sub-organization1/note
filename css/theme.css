@@ -1,0 +1,67 @@
+/* 色と書体。文字色の組み合わせは tools/contrast.mjs でコントラスト比を検査している。 */
+
+[data-mode='light'] {
+  color-scheme: light;
+  --bg: #f3f5f4;
+  --surface: #ffffff;
+  --sunken: #e9eceb;
+  --ink: #22282a;
+  --ink-2: #566064;
+  --line: #dce1df;
+  --line-2: #c3cac7;
+  --edge: #7f8b87;
+  --danger: #b3352c;
+  --soft-rate: 10%;
+  --mark: #fbe7a1;
+  --shade: rgb(24 32 32 / 0.34);
+  --lift: 0 1px 2px rgb(24 40 40 / 0.05), 0 8px 28px rgb(24 40 40 / 0.1);
+}
+[data-mode='dark'] {
+  color-scheme: dark;
+  --bg: #141718;
+  --surface: #1d2122;
+  --sunken: #272c2e;
+  --ink: #e7eaea;
+  --ink-2: #a8b2b5;
+  --line: #2e3436;
+  --line-2: #465054;
+  --edge: #6b777b;
+  --danger: #ff9a8f;
+  --soft-rate: 18%;
+  --mark: #6b5712;
+  --shade: rgb(0 0 0 / 0.55);
+  --lift: 0 1px 2px rgb(0 0 0 / 0.3), 0 12px 32px rgb(0 0 0 / 0.45);
+}
+
+/* テーマカラー（和の色名） */
+[data-mode='light'][data-accent='seiji'] { --accent: #1f6f6b; --on-accent: #ffffff; }
+[data-mode='light'][data-accent='ai'] { --accent: #2f568f; --on-accent: #ffffff; }
+[data-mode='light'][data-accent='wakatake'] { --accent: #35704a; --on-accent: #ffffff; }
+[data-mode='light'][data-accent='fuji'] { --accent: #6a579f; --on-accent: #ffffff; }
+[data-mode='light'][data-accent='sakura'] { --accent: #a34463; --on-accent: #ffffff; }
+[data-mode='light'][data-accent='kaki'] { --accent: #9c4d24; --on-accent: #ffffff; }
+[data-mode='light'][data-accent='yamabuki'] { --accent: #7d5d10; --on-accent: #ffffff; }
+[data-mode='light'][data-accent='sumi'] { --accent: #444d53; --on-accent: #ffffff; }
+
+[data-mode='dark'][data-accent='seiji'] { --accent: #7fccc4; --on-accent: #0e2523; }
+[data-mode='dark'][data-accent='ai'] { --accent: #a3c0f0; --on-accent: #101d33; }
+[data-mode='dark'][data-accent='wakatake'] { --accent: #97cfa6; --on-accent: #10251a; }
+[data-mode='dark'][data-accent='fuji'] { --accent: #c5b6ef; --on-accent: #1f1738; }
+[data-mode='dark'][data-accent='sakura'] { --accent: #f0acc0; --on-accent: #35101d; }
+[data-mode='dark'][data-accent='kaki'] { --accent: #f0b592; --on-accent: #341605; }
+[data-mode='dark'][data-accent='yamabuki'] { --accent: #dfc273; --on-accent: #2a1f03; }
+[data-mode='dark'][data-accent='sumi'] { --accent: #c6ced2; --on-accent: #1b2124; }
+
+:root {
+  --soft: color-mix(in srgb, var(--accent) var(--soft-rate), var(--surface));
+  --gothic: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  --mincho: 'Hiragino Mincho ProN', 'Noto Serif JP', 'Yu Mincho', serif;
+  --maru: 'Hiragino Maru Gothic ProN', 'Zen Maru Gothic', 'Kosugi Maru', 'BIZ UDPGothic', sans-serif;
+  --font: var(--gothic);
+  --bold: 600;
+  --leading: 1.72;
+  --out: cubic-bezier(0.22, 0.8, 0.26, 1);
+}
+[data-font='mincho'] { --font: var(--mincho); }
+[data-font='maru'] { --font: var(--maru); --bold: 500; }
+[data-leading='wide'] { --leading: 1.95; }
